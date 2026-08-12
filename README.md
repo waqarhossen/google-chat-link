@@ -1,6 +1,6 @@
 # Google Chat Direct Link
 
-A simple batch/PowerShell script to open Google Chat and start a conversation with anyone.
+A simple batch/PowerShell script to open Google Chat and start a conversation with anyone instantly.
 
 ## Quick Start
 
@@ -12,9 +12,9 @@ A simple batch/PowerShell script to open Google Chat and start a conversation wi
 
 ## Files Included
 
-- `send-message.bat` - Main script (recommended)
-- `open-google-chat.bat` - Simple version
-- `open-google-chat.ps1` - PowerShell version with colors
+- `send-message.bat` - **Main script (recommended)** - Opens Google Chat and copies email to clipboard
+- `open-google-chat.bat` - Simple version - Just opens Google Chat
+- `open-google-chat.ps1` - PowerShell version with colored output
 
 ## How It Works
 
@@ -39,6 +39,16 @@ The script:
 - Edit the `.bat` file
 - Change `set TARGET_EMAIL=ceh.waqar@gmail.com` to your desired email
 
+## Author
+
+**Waqar Hossen**
+- GitHub: [@waqarhossen](https://github.com/waqarhossen)
+- Email: ceh.waqar@gmail.com
+
 ## License
 
-Free to use and modify.
+Free to use and modify. Feel free to fork and improve!
+
+## Contributing
+
+Contributions are welcome! Feel free to open issues or submit pull requests.
